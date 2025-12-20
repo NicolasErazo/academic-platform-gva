@@ -74,44 +74,24 @@ table.dataTable.no-footer {
 }
 
 /* ==============================================
-   Modal
+   Modal - Bootstrap 5 Compatibility
    ============================================== */
-.modal-backdrop {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: rgba(0, 0, 0, 0.5);
-    z-index: 1050;
-    display: flex;
+/* Ensure Bootstrap 5 modals are centered */
+.modal.show {
+    display: flex !important;
     align-items: center;
     justify-content: center;
-    padding: 1rem;
-    opacity: 0;
-    visibility: hidden;
-    transition: var(--gva-transition);
 }
 
-.modal-backdrop.show {
-    opacity: 1;
-    visibility: visible;
+.modal-dialog {
+    margin: 0 auto;
 }
 
-.modal {
+.modal-content {
     background: var(--gva-white);
     border-radius: var(--gva-radius-lg);
     box-shadow: var(--gva-shadow-xl);
-    max-width: 500px;
-    width: 100%;
-    max-height: 90vh;
-    overflow: hidden;
-    transform: scale(0.95);
-    transition: var(--gva-transition);
-}
-
-.modal-backdrop.show .modal {
-    transform: scale(1);
+    border: none;
 }
 
 .modal-header {
